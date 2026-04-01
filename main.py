@@ -73,6 +73,7 @@ async def create_order(order: Order):
     except Exception as e:
         return {"status": "error", "message": str(e)}
 
+# 👇 ประตูหน้าบ้าน เอาไว้รับแขกและเอาใจยาม Render 👇
 @app.get("/")
 def read_root():
-    return {"message": "Sumday POS Backend is Online (Bulletproof Mode)!"}
+    return {"message": "Hello Render! Sumday POS is awake and healthy! 🟢"}
